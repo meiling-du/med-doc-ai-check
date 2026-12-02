@@ -1,0 +1,91 @@
+﻿类别,中文,英文,缩写,出处 / 备注
+机构,国家药品监督管理局,National Medical Products Administration,NMPA,
+机构,药品审评中心,Center for Drug Evaluation,CDE,NMPA 下属
+机构,人用药品技术要求国际协调理事会,International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use,ICH,中国 2017 年加入
+机构,美国食品药品监督管理局,Food and Drug Administration,FDA,
+机构,欧洲药品管理局,European Medicines Agency,EMA,
+申请类型,药物临床试验申请,Investigational New Drug Application,IND,
+申请类型,新药上市申请,New Drug Application,NDA,
+申请类型,生物制品许可申请,Biologics License Application,BLA,美国用语
+申请类型,仿制药申请,Abbreviated New Drug Application,ANDA,美国用语
+申请类型,补充申请,Supplemental Application,,上市后变更
+申请类型,上市后变更,Post-approval Change,,ICH Q12
+制度,药品上市许可持有人,Marketing Authorization Holder,MAH,药品管理法
+制度,优先审评审批,Priority Review,,药品注册管理办法
+制度,突破性治疗药物,Breakthrough Therapy,,药品注册管理办法
+制度,附条件批准,Conditional Approval,,药品注册管理办法
+制度,特别审批,Special Approval,,药品注册管理办法
+制度,沟通交流会议,Communication Meeting,,如 Pre-IND、Pre-NDA 会议
+制度,发补（补充资料通知）,Deficiency Letter / Request for Supplementary Information,,审评中要求补充资料
+制度,注册核查,Registration Inspection,,
+制度,注册检验,Registration Testing,,
+制度,仿制药质量和疗效一致性评价,Consistency Evaluation of Generic Drugs,,
+制度,参比制剂,Reference Listed Drug,RLD,
+制度,原辅包关联审评,Associated Review of APIs / Excipients / Packaging,,类似美国 DMF
+制度,药物主文件,Drug Master File,DMF,美国用语
+资料,通用技术文档,Common Technical Document,CTD,ICH M4
+资料,电子通用技术文档,Electronic Common Technical Document,eCTD,
+资料,质量综述,Quality Overall Summary,QOS,CTD 2.3
+资料,临床研究报告,Clinical Study Report,CSR,ICH E3
+资料,研究者手册,Investigator's Brochure,IB,
+资料,临床试验方案,Clinical Trial Protocol,,
+资料,方案修订,Protocol Amendment,,
+资料,知情同意书,Informed Consent Form,ICF,
+资料,统计分析计划,Statistical Analysis Plan,SAP,
+资料,风险管理计划,Risk Management Plan,RMP,ICH E2E
+资料,研发期间安全性更新报告,Development Safety Update Report,DSUR,ICH E2F
+资料,定期获益-风险评估报告,Periodic Benefit-Risk Evaluation Report,PBRER,ICH E2C(R2)
+资料,定期安全性更新报告,Periodic Safety Update Report,PSUR,
+规范,药物临床试验质量管理规范,Good Clinical Practice,GCP,ICH E6
+规范,药物非临床研究质量管理规范,Good Laboratory Practice,GLP,
+规范,药品生产质量管理规范,Good Manufacturing Practice,GMP,
+规范,药物警戒质量管理规范,Good Pharmacovigilance Practice,GVP,
+CMC,化学、生产和控制,"Chemistry, Manufacturing and Controls",CMC,
+CMC,原料药,Active Pharmaceutical Ingredient / Drug Substance,API,CTD 3.2.S
+CMC,制剂,Drug Product,,CTD 3.2.P
+CMC,辅料,Excipient,,
+CMC,质量标准,Specification,,ICH Q6A
+CMC,杂质,Impurity,,ICH Q3A / Q3B
+CMC,遗传毒性杂质,Mutagenic Impurity,,ICH M7
+CMC,残留溶剂,Residual Solvents,,ICH Q3C
+CMC,元素杂质,Elemental Impurities,,ICH Q3D
+CMC,稳定性试验,Stability Testing,,ICH Q1A
+CMC,加速试验 / 长期试验,Accelerated / Long-term Testing,,ICH Q1A
+CMC,强制降解试验,Forced Degradation Study,,
+CMC,有效期,Shelf Life,,
+CMC,复检期,Retest Period,,原料药
+CMC,工艺验证,Process Validation,,
+CMC,批生产记录,Batch Record,,
+CMC,检验报告书,Certificate of Analysis,COA,
+CMC,包装系统,Container Closure System,,CTD 3.2.S.6 / 3.2.P.7
+非临床,安全药理学,Safety Pharmacology,,ICH S7A
+非临床,重复给药毒性,Repeated-dose Toxicity,,
+非临床,遗传毒性,Genotoxicity,,ICH S2
+非临床,致癌性,Carcinogenicity,,ICH S1
+非临床,生殖毒性,Reproductive Toxicity,,ICH S5
+非临床,毒代动力学,Toxicokinetics,TK,
+非临床,未见不良反应剂量水平,No Observed Adverse Effect Level,NOAEL,
+临床,首次人体试验,First-in-Human,FIH,
+临床,药代动力学,Pharmacokinetics,PK,
+临床,药效学,Pharmacodynamics,PD,
+临床,生物等效性,Bioequivalence,BE,
+临床,关键研究,Pivotal Study,,
+临床,主要终点,Primary Endpoint,,
+临床,随机对照试验,Randomized Controlled Trial,RCT,
+临床,数据监查委员会,Data Monitoring Committee,DMC,
+临床,真实世界证据,Real-World Evidence,RWE,
+安全性,不良事件,Adverse Event,AE,ICH E2A
+安全性,药品不良反应,Adverse Drug Reaction,ADR,ICH E2A
+安全性,严重不良事件,Serious Adverse Event,SAE,ICH E2A
+安全性,可疑且非预期严重不良反应,Suspected Unexpected Serious Adverse Reaction,SUSAR,需快速报告
+安全性,参考安全性信息,Reference Safety Information,RSI,判断是否预期的依据
+说明书,说明书,Package Insert / Prescribing Information,,
+说明书,标签,Labeling,,
+说明书,适应症,Indications,,
+说明书,用法用量,Dosage and Administration,,
+说明书,禁忌,Contraindications,,
+说明书,注意事项,Precautions,,
+说明书,警示语 / 黑框警告,Boxed Warning,,
+说明书,药物相互作用,Drug Interactions,,
+说明书,特殊人群用药,Use in Specific Populations,,
+说明书,药物过量,Overdosage,,

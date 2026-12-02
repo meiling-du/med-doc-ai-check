@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+
+# 个人备忘，不公开
+WORKPLAN.md
+docs/interview.md
+
+# 原文 PDF 体积大，按 01_资料清单.md 自行下载
+source/*.pdf
+source/_candidates/
+source/_preview/
